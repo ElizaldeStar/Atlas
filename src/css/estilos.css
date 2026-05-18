@@ -1,0 +1,166 @@
+html{
+    background-color: rgb(24, 26, 27);
+}
+
+header{
+
+    top: 0;
+    left: 0;
+    width: 100%;
+}
+
+body{
+    justify-content: center;
+    justify-items: center;
+}
+
+
+
+.divisor{
+    border: none;
+    height: 1px;
+    background-color: gray;
+    padding-left: 10%;
+    padding-right: 10%;
+    margin: 20px 0;
+    opacity: 90%;
+}
+
+.entrada{
+    text-align: justify;
+    text-justify: inter-word;
+    color: white;
+    padding-left: 12px;
+    font-family: "Nunito", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: 700;
+    font-style: normal;
+    font-size: 17px;
+    text-decoration: none;
+}
+
+.subtitulo{
+    text-align: justify;
+    text-justify: inter-word;
+    color: white;
+
+    font-family: "Nunito", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: 700;
+    font-style: normal;
+    font-size: 30px;
+    text-decoration: none;
+    
+}
+
+.enlaces{
+    text-align: justify;
+    text-justify: inter-word;
+    color: white;
+    padding-left: 12px;
+    font-family: "Nunito", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: 750;
+    font-style: normal;
+    font-size: 20px;
+    text-decoration: none;
+}
+
+.enlaces:hover{
+    color: blueviolet;
+}
+
+.separador {
+    height: 10px;          /* El grosor del espacio */
+    margin: 3px 0;         /* Espacio extra si lo necesitas */
+}
+
+/*Inicio de portada general*/
+
+.registro_container{
+    display: flex;
+    background-color: rgb(24, 26, 27);
+    height: 4em;
+    width: auto;
+    padding-left: 1%;
+    align-items: center;
+}
+
+.ico_registro{
+    width: 35px;
+    height: 35px;
+    object-fit: cover;
+    border-radius: 8px;
+}
+
+.texto_registro{
+    color: white;
+    padding-left: 12px;
+    font-family: "Nunito", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: 700;
+    font-style: normal;
+    font-size: 17px;
+    text-decoration: none;
+}
+
+.texto_registro:hover{
+    color: blueviolet;
+}
+
+.portada {
+    width: 100%;
+    height: 20em;
+    overflow: hidden;
+    position: relative;
+}
+
+.imagen {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center center;
+    display: block;
+}
+
+/*Final de portada general*/
+
+/*Inicio de seccion, titulo, iconos, logos y conotenido*/
+.section_format{
+
+    /*background-color: red;*/
+    height: 100%;
+
+    padding-left: 10%;
+    padding-right: 10%;
+    justify-items: center;
+    justify-content: center;
+}
+
+.titulo{
+    display: flex;
+    /*background-color: rebeccapurple;*/
+    align-items: center;
+}
+
+.ico_titulo{
+    object-fit: cover;
+    border-radius: 16px;
+    padding-left: 10px;
+    padding-right: 10px;
+    width: 50px;
+    height: 50px;
+    object-fit: cover;
+}
+
+.formato_titulo{
+    color: white;
+    
+    font-family: "Nunito", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: 800;
+    font-style: normal;
+    font-size: 32px;
+    text-decoration: none;
+
+}
