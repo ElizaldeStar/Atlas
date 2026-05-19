@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<!-- OBLIGATORIO -->
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
+  <!-- SEO Básico -->
+  <meta name="description" content="Cola de media noche es un grimorio simple de recoleccion de datos informaticos y de electronica.">
+  <meta name="robots" content="index, follow">
+
+  <!-- Autor y palabras clave (opcional) -->
+  <meta name="author" content="YuukiFoxy">
+
+  <!-- Estética (móviles y navegadores modernos) -->
+  <meta name="theme-color" content="#ffffff">
+
+  <!-- Open Graph para redes sociales -->
+  <meta property="og:title" content="Yuuki Atlas">
+  <meta property="og:description" content="[Atlas] es una wiki que recopila informacion informatica y electronica incluyendo sistemas.">
+  <meta property="og:image" content="https://example.com/imagen.jpg">
+  <meta property="og:url" content="https://example.com">
+  <meta property="og:type" content="website">
+
+  <title>Yuuki Atlas</title>
+
+  <!-- Estilos (puedes reemplazar esto con tu archivo CSS) -->
+  <link rel="stylesheet" href="../src/css/normalize.css"/>
+  <link rel="stylesheet" href="../css/normalize.css"/>
+  <link rel="stylesheet" href="../css/estilos.css">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Nunito:ital,wght@0,200..1000;1,200..1000&display=swap" rel="stylesheet">
+
+</head>
+<body>
+    <header>
+
+<!-- Registro container, decoracion del header liston morado del grimorio -->
+        <div class="registro_container">
+                <img class="ico_registro" src="../img/icono.jpg"/>
+                <p>
+                    <a href="index.html" class="texto_registro">Yuuki Atlas</a>
+                </p>
+        </div>
+<!-- Final del container decorativo header -->
+
+<!-- Portada de hoja -->
+        <div class="portada">
+            <img class="imagen" src="../img/portada4.jpg"/>
+        </div>
+<!-- Fin de portada de hoja -->
+    </header>
+
+<!-- Inicio de primer seccion, titulo, iconos, logos y contenido-->
+    <section class="section_format">
+
+        <div class="titulo">
+            <img class="ico_titulo" src="../img/icono3.png"/>
+            <h2 class="formato_titulo">Formulas ♾️</h2>
+        </div>
+
+        <div class="divisor"></div>
+        <p class="entrada">Sección dedicada a reunir distintas fórmulas en cada campo, por ejemplo fórmulas para resistencias, para leds, para diodos, o resistencias de protección, y otros más, en este espacio se encontrarán las fórmulas rápidas para poder hacer cálculos de componentes en caso de necesitarse.</p>
+<div class="divisor"></div>
+
+<br>
+
+<p class="subtitulo">⚡ Potencia </p>
+<div class="separador"></div>
+<br>
+
+<p class="subtitulo">Definición de potencia:</p>
+
+<div class="separador"></div>
+<p class="entrada">En electrónica, la potencia eléctrica es la velocidad a la que un elemento consume, transforma o entrega energía en un momento determinado. En palabras más simples: es la cantidad de energía que un componente (como una resistencia, un motor o un LED) "gasta" o disipa por segundo.</p>
+
+<div class="separador"></div>
+<p class="entrada">Cuando un componente eléctrico consume una corriente este genera una cantidad de calor debido al paso del campo eléctrico y el movimiento de los electrones, hay que recordar que el amperaje es el número de electrones que pasan en un determinado punto en un lugar preciso, la potencia sería una combinación de esto, para ponerlo más claro usaré el ejemplo básico de lo anteriormente dicho.</p>
+
+<div class="separador"></div>
+<p class="entrada">Si imaginamos que hay un cable de 5 cm y dividimos ese cable en 2 puntos sin cortarlo de la siguiente manera, tomamos 1 cm de ese cable y donde inicia el centímetro lo llamamos punto A, luego al final del centímetro lo marcamos y lo llamamos punto B, entonces entre el punto A y B, pasara un campo eléctrico que es la fuerza que experimentan los electrones para moverse o diferencia de potencial, y electrones, el número de electrones que pasen entre A y B en un determinado tiempo se le conoce como Amperaje, la fuerza que empuja esos electrones es el voltaje, hay que recordar que no hay electrones nuevos, sino que son los propios que ya tiene el material, cuando un electrón se mueve por el material causa resistencia debido a la resistencia del material, significa que los electrones no chocan contra átomos, sino que los deben rodear, este movimiento causa calor por fricción y ese calor es también potencia, es decir si excedemos la potencia el material se quema porque no puede soportar dicha cantidad de calor y, por lo tanto, se funde, todo material tiene una potencia cualquier material eléctrico, conductor y semiconductor tiene potencia hasta los materiales aislantes aunque es muy chica pero la tienen.</p>
+
+<div class="separador"></div>
+<p class="entrada">Aunque la explicación anterior no sea del todo exacta o correcta es más que suficiente para comprender los Julios que es la energía calorífica que es generada por la potencia del dispositivo y su voltaje y amperaje, una vez comprendido que es la potencia y como funciona dentro del mismo, es momento de usar sus fórmulas para poder calcularla correctamente.</p>
+
+<div class="separador"></div>
+<p class="entrada">En circuitos de corriente continua (CC), la potencia se calcula multiplicando el voltaje (la fuerza de la corriente) por la intensidad (la cantidad de corriente que fluye):</p>
+
+<div class="separador"></div>
+<p class="formulas">\( P = V \cdot I \)</p>
+<p class="subformulas">P = Potencia en Batios (W)</p>
+<p class="subformulas">V = Voltaje en Voltios (V)</p>
+<p class="subformulas">I = Intencidad de corriente en Amperios (I)</p>
+<p class="subtitulo">Relación con la Ley de Ohm</p>
+<p class="entrada">Si combinamos la Ley de Watt con la Ley de Ohm \( V = I \cdot R \), podemos obtener otras dos fórmulas muy útiles para calcular la potencia en función de la resistencia (R) del componente:</p><div class="separador"></div>
+<p class="formulas">\( P = I^2 R \)</p>
+<p class="formulas">\( P = \frac{V^2}{R} \)</p>
+<div class="separador"></div>
+<p class="entrada">La potencia en el mundo aplicado no se disipa, sino que esta es transformada, un ejemplo sería en forma de calor en las resistencias por ejemplo o en los cables, otro ejemplo es en los diodos led, la potencia se transforma en diodos luz y calor, y en los motores se convierte en energía mecánica que también puede generar calor.</p>
+<p class="entrada">En el caso de los (W) para saber qué tipo de (W) se debe usar en una unidad tenemos que 1W = 1, 1/4W = 0.25W como conversión simple, solo se saca la fracción y de esta forma se sabe qué usar, a continuación un ejemplo:</p>
+
+<div class="img_cont">
+    <img class="img" src="../img/circuito1.jpg">
+</div>
+
+<div class="separador"></div>
+<p class="entrada">Para resolver el circuito de arriba en la parte de potencia debemos hacer los cálculos necesarios para poder obtener los datos, en este caso sabemos que el circuito tiene 5V por la imagen, y está usando una resistencia de 220 Ohmios, también sabemos que por el tipo de led según su data, es de 3V la caída de tensión del mismo, para poder saber la (I) de cada componente es necesario resolver todo el circuito.</p>
+<p class="entrada">Sabemos que en este caso al ser un diodo led blanco este usa un máximo de 20 mA para funcionar, pero el problema es que este es un dato teórico y no aplicado al circuito, entonces hay que resolver el circuito para saber como usar la potencia correctamente, primero resolvamos la resistencia total del mismo, hay que recordar que la ley de OHM solo aplica a circuitos resistivos por lo que debemos aplicarlo correctamente para no tener datos erróneos, ya que este es un circuito de un diodo led con una perdida y una resistencia usaremos la siguiente fórmula.</p>
+<p class="formulas">\( I = \frac{V}{R} \)</p>
+<p class="formulas">\( I = \frac{5}{220} = 0.0227 A \)</p>
+<p class="entrada">Notaremos que en este caso nos da un total de 0.0227A, pero no es el valor correcto, lo fuera si el circuito fuera puramente resistivo, pero no lo es, en este caso hay que descontar la caída de tensión del diodo led emisor para poder obtener la intensidad correcta para nuestro diodo led, usando la siguiente formula.</p>
+<p class="formulas">\(I = \frac{Vf - Vled}{220} = I = \frac{5-3}{220} = 0.0090A \)</p>
+<p class="entrada">Ahora si con este dato podemos estimar la intensidad que está pasando por nuestro diodo led en ese momento y con el voltaje ajustado correctamente dándonos un valor de: 0.0090A, ahora hace falta obtener el valor de la resistencia en amperios también para poder obtener la potencia de ella, debido a que se debe saber la potencia de cada uno de los componentes para tener la potencia total del circuito y de cada elemento de esta forma se sabrá qué tipo de componentes escoger para nuestro circuito.</p>
+<p class="entrada">Para obtener primero el voltaje que está pasando por la resistencia se debe de obtener la intensidad del circuito y la resistencia, en este caso al ser un circuito en serie la intensidad es la misma en todas partes del circuito por lo que usaré la siguiente fórmula para obtener el voltaje de la resistencia:</p>
+<p class="formulas">\( V = I \cdot R = 0.0090A \cdot 220  = 1.98V \)</p>
+<p class="entrada">Una vez sabiendo el voltaje que pasa por la resistencia ahora si se puede calcular su intensidad haciendo uso de la fórmula:</p>
+<p class="formulas">\(I = /frac{V}{R} = I = \frac{2}{220} = 0.0090A \)</p>
+<p class="entrada">Comprobamos que la intensidad es la misma para cada parte aunque el voltaje sea diferente en los componentes, por lo que podemos observar que al salir de la batería hay 5V después pasa a 5-2V que da 3 restantes, pero la resistencia se queda 2 y finalmente entrega lo demás a tierra, a simple vista parece que falta voltaje, pero si usted observa bien se dará cuenta de la siguiente cadena, es 5V a la salida de la batería, al pasar por la resistencia se le resta la caída de tensión del diodo led es decir 5-3V que usa el led quedan 2 restantes, pero porque en los cálculos es invertido, eso es porque de cálculo para cada componente y no montado en el circuito.</p>
+<p class="entrada">Ahora si tenemos todos los datos necesarios para poder calcular la potencia del circuito, primero sabemos que el amperaje es de 0.0090A en cada parte del circuito esto a nivel teórico no exacto, con este amperaje podemos usar el valor de voltaje de cada componente para poder calcular su potencia, primero resolveremos la resistencia, sabiendo que esta tiene 2V en consumo usaremos la siguiente fórmula para saber su potencia.</p>
+<p class="formulas">\( P = V \cdot I\ = P = 2V \cdot 0.0090A = 0.018W \)</p>
+<p class="entrada">Con este dato resolvimos la potencia de la resistencia, a continuación sigue nuestro diodo led, tomando en cuenta las medidas correctas no las generales, si vemos en el cálculo anterior nuestro diodo led tiene una caída de tensión de 2V, significa que el consume 3V no 2, porque esos 2V se convierten en luz y calor y son emitidos por el diodo, por lo tanto para resolver el diodo led no se debe hacer uso de su voltaje en caída sino de su voltaje en consumo que son 3V.</p>
+<p class="formulas">\( P = V \cdot I = P = 3V \cdot 0.0090A = 0.027W \)</p>
+<p class="entrada">Finalmente, tenemos la información necesaria para poder completar la potencia de nuestro circuito y saber qué componentes usar, para ello solo nos queda calcular la potencia total de nuestro circuito haciendo uso de los resultados anteriores, para nuestra resistencia su potencia es de (0.018W) y para nuestro diodo led es de: (0.027W), ya que la potencia total es la suma de todas las potencias entonces usaremos la siguiente fórmula.</p>
+<p class="formulas">\(PT = 0.0018W + 0.027W = 0.045W \)</p>
+<p class="entrada">Finalmente, logramos obtener la potencia total del circuito que es 0.045W como potencia final, casi 1/2W de potencia, con estos datos en cuenta podemos seleccionar los componentes adecuados para nuestro circuito, para la resistencia ya que es de apenas 0.018W podemos usar libremente 1 resistencia de 1/4 de Watt y para el diodo led de 0.027W igualmente, pero se debe saber que hay un margen de seguridad de mínimo 4, significa que debemos multiplicar x4 los valores para ver si estamos dentro o fuera, en este caso y para no alargarlo si tenemos 0.018W para la resistencia se multiplica por 4 dando: 0.072W si tomamos en cuenta que 1W vale 1 y 1/4 de Watt vale 0.25, entonces estamos muy por encima del margen de seguridad para este circuito, significa que el calor no fundirá la resistencia ni el diodo led, de igual forma para el diodo led es 0.027W por 4: 0.108W aquí quedamos un poco más ajustados, pero los diodos led escogidos son igualmente de 1/4 de Watt dentro del rango de seguridad, pero por mitad, si se quiere obtener un mejor rango de seguridad entonces escoger 1 diodo led de 1/2W y no de 1/4, este puede llegar a brillar un poco menos o requerir más voltaje lo correcto sería 1/4W, con esto se finaliza el apartado de potencia.</p>
+
+
+
+<div class="separador"></div>
+<p class="entrada"></p>
+<div class="separador"></div>
+<p class="entrada"></p>
+<div class="separador"></div>
+<p class="entrada"></p>
+<div class="separador"></div>
+<p class="entrada"></p>
+
+<a class="bkbuttonleft" href="formulas_index.html"><---Regresar a Formulas</a>
+<a class="bkbuttonrigth" href="../../index.html">Regresar a Index---></a>
+
+
+    </section>
+    <footer>
+        <p><small>&copy; 2025</small></p>
+    </footer>
+</body>
+</html>

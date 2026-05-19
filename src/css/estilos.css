@@ -164,3 +164,55 @@ body{
     text-decoration: none;
 
 }
+
+.bkbuttonleft{
+    position: fixed;
+    bottom: 10px;
+    left: 10px;
+    margin: 0;
+}
+
+.bkbuttonrigth{
+    position: fixed;
+    bottom: 10px;
+    right: 10px;
+    margin: 0;
+}
+
+.formulas{
+    text-align: center;
+    text-justify: inter-word;
+    color: white;
+    padding-left: 12px;
+    font-family: "Nunito", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: 700;
+    font-style: normal;
+    font-size: 30px;
+    text-decoration: none;
+}
+
+.subformulas{
+    text-align: center;
+    text-justify: inter-word;
+    color: white;
+    padding-left: 12px;
+    font-family: "Nunito", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: 700;
+    font-style: normal;
+    font-size: 20px;
+    text-decoration: none;
+}
+
+.img_cont{
+    display: flex;
+    justify-content: center;
+    width: 100%;
+    
+}
+
+.img{
+    width: 600px;
+    height: auto;
+}
